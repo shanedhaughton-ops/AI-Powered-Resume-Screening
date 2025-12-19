@@ -111,6 +111,28 @@ AI-Powered-Resume-Screening/
    streamlit run app/app.py
    ```
 
+### 🔒 Windows 11 Full-Screen Lock Screen (code: `1234`)
+Use `app/startup_lock_screen.py` to cover the desktop with a full-screen GUI that only closes after entering the shutdown code.
+
+**Run manually**
+```bash
+python app/startup_lock_screen.py
+```
+
+**Start automatically at sign-in**
+1. Identify your Python path (for example `C:\Python312\python.exe`).
+2. Create a file named `lock_screen.bat` containing:
+   ```bat
+   @echo off
+   "C:\Python312\python.exe" "C:\path\to\AI-Powered-Resume-Screening\app\startup_lock_screen.py"
+   ```
+3. Place `lock_screen.bat` in your Startup folder:
+   ```
+   %APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup
+   ```
+   (You can open the folder quickly via `Win + R`, then paste the path above.)
+4. Log out and back in to confirm the GUI launches automatically. Enter `1234` to close it when needed.
+
 ---
 
 ## 🌐 Lab Source
